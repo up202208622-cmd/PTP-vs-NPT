@@ -1,0 +1,5 @@
+# Scripts de shell têm de ficar com fim de linha LF, mesmo em Windows
+*.sh   text eol=lf
+*.py   text eol=lf
+*.yaml text eol=lf
+*.conf text eol=lf

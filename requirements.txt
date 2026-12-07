@@ -1,0 +1,5 @@
+pyyaml
+pytest
+numpy
+pandas
+matplotlib
